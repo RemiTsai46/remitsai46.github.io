@@ -1,0 +1,81 @@
+<svg width="512" height="512" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- <rect x="0" y="0" width="128" height="128" stroke="#999" stroke-width="4" fill="none"/> -->
+
+	<!-- cat gold gradient -->
+	<radialGradient id="gold_grad">
+		<stop offset="50%" stop-color="#fd9"/>
+    <stop offset="100%" stop-color="#db3"/>
+  </radialGradient>
+
+	<!-- ear 1 -->
+	<path d="
+	M 27 81
+	Q 21,48 50,65
+	L 27 81 
+	" fill="#fcc" stroke="#420" stroke-width="3"/>
+
+	<!-- ear 2 -->
+	<path d="
+	M 100 82
+	Q 108,46 77,65
+	L 100 82
+	" fill="#fcc" stroke="#420" stroke-width="3"/>
+
+	<!-- cat face -->
+  <circle cx="64" cy="110" r="48" fill="url(#gold_grad)" stroke="#420" stroke-width="2"/>
+	<!-- hair 1 -->
+	<path d="
+	M 22.430780618346944 86
+	L 105.56921938165306 86
+	A 48 48 0 0 0 22.430780618346944 86
+	" fill="#420" />
+	<!-- hair 2 -->
+	<pattern id="hair" x="0" y="1" width="42" height="5" patternUnits="userSpaceOnUse">
+		<path d="
+		M 0 0
+		M 1 0 l -0.12 2.35
+		M 2 0 l 0.09 1.78
+		M 4 0 l -0.37 1.48
+		M 5 0 l 0.42 1.53
+		M 7 0 l 0.29 2.32
+		M 8 0 l 0.21 1.45
+		M 10 0 l -0.44 1.36
+		M 11 0 l 0.47 1.67
+		M 13 0 l -0.27 1.78
+		M 14 0 l 0.17 1.44
+		M 15 0 l -0.23 1.74
+		M 17 0 l -0.23 1.52
+		M 18 0 l -0.22 1.52
+		M 19 0 l 0.32 2.37
+		M 21 0 l 0.45 2.41
+		M 23 0 l -0.27 1.63
+		M 25 0 l -0.24 1.42
+		M 26 0 l -0.30 1.32
+		M 27 0 l 0.49 1.94
+		M 29 0 l -0.41 2.24
+		M 30 0 l -0.41 2.44
+		M 31 0 l 0.41 1.59
+		M 33 0 l -0.33 1.35
+		M 34 0 l 0.36 1.46
+		M 35 0 l 0.3 1.82
+		M 37 0 l -0.42 1.46
+		M 39 0 l -0.31 1.22
+		M 40 0 l -0.27 1.47
+		M 41 0 l 0.22 1.36
+		" stroke="#420" stroke-width="2" stroke-linecap="round"/>
+	</pattern>
+	<rect x="22" y="85" fill="url(#hair)" width="84" height="5" />
+
+	<!-- cat eyes -->
+  <circle cx="43" cy="105" r="6" fill="#420"/>
+  <circle cx="84" cy="105" r="6" fill="#420"/>
+
+	<!-- cat mouth -->
+	<path d="
+	M 57 111
+	C 49,123 64,123 63.5,116
+	M 71 110.5
+	C 80,122 64,124 63.5,116
+	" fill="none" stroke="#420" stroke-width="3" stroke-linecap="round" />
+</svg>
+
